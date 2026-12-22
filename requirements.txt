@@ -1,2 +1,5 @@
 requests
 unidecode
+pandas
+numpy
+scipy
