@@ -14,7 +14,7 @@ concurrency: daily
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -26,6 +26,7 @@ jobs:
           path: cache
           key: nba-cache-${{ github.run_id }}
           restore-keys: nba-cache-
+      - run: python3 -W ignore feed.py ${{ github.event.inputs.slate }}
       - run: python3 run.py ${{ github.event.inputs.slate }}
       - name: commit
         run: |
