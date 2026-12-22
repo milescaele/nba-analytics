@@ -1,0 +1,36 @@
+name: daily-nba-analytics
+on:
+  schedule:
+    - cron: '50 4 * * *'   # 12:50 SGT - main run for that night's US games
+    - cron: '0 22 * * *'   # 06:00 SGT - refresh, adds the previous night's late games
+  workflow_dispatch:
+    inputs:
+      slate:
+        description: 'US Eastern game date (YYYY-MM-DD), blank = automatic'
+        required: false
+permissions:
+  contents: write
+concurrency: daily
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: sudo apt-get install -y poppler-utils && pip install -r requirements.txt
+      - uses: actions/cache@v4
+        with:
+          path: cache
+          key: nba-cache-${{ github.run_id }}
+          restore-keys: nba-cache-
+      - run: python3 run.py ${{ github.event.inputs.slate }}
+      - name: commit
+        run: |
+          git config user.name "nba-analytics-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add nba/
+          git diff --cached --quiet || git commit -m "data: $(date -u +%FT%TZ)"
+          git push
