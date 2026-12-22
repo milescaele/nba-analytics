@@ -22,10 +22,11 @@ from model import Data, p_over, ALL
 import project as PJ
 NAMES = {'pts': 'points', 'reb': 'rebounds', 'ast': 'assists', 'fg3m': 'threes_made', 'stl': 'steals', 'blk': 'blocks',
          'pra': 'pts_reb_ast', 'pr': 'pts_reb', 'pa': 'pts_ast', 'ra': 'reb_ast'}
+CAL = 0.7   # stated chance = 50% + 0.7 x (model chance - 50%): calibrated on Nov 10-30, checked on Dec 1-21
 MIN_SZN = {'pts': 5, 'reb': 2, 'ast': 1.5, 'fg3m': 0.8, 'stl': 0.6, 'blk': 0.6, 'pra': 8, 'pr': 7, 'pa': 6, 'ra': 3}
-# how often picks at each chance hit in the Dec 8-21 backtest (props a book would list)
-TESTED = [dict(chance='50-55%', hit=0.507), dict(chance='55-60%', hit=0.545), dict(chance='60-65%', hit=0.583),
-          dict(chance='65-70%', hit=0.640), dict(chance='70%+', hit=0.690)]
+# how often picks at each (calibrated) chance hit in the Dec 8-21 backtest (props a book would list)
+TESTED = [dict(chance='50-55%', hit=0.511), dict(chance='55-60%', hit=0.576), dict(chance='60-65%', hit=0.636),
+          dict(chance='65-70%', hit=0.685), dict(chance='70%+', hit=0.745)]
 
 D = Data()
 P = PJ.project(D, slate)
@@ -37,12 +38,12 @@ for p in P['players']:
         lo = max(0.5, math.floor(st['lo']) - 1.5); hi = st['hi'] + 1.5
         ladder, l = {}, lo
         while l <= hi:
-            ladder[f'{l:.1f}'] = round(p_over(mu, l, **dp), 3); l += 1
+            ladder[f'{l:.1f}'] = round(0.5 + CAL * (p_over(mu, l, **dp) - 0.5), 3); l += 1
         fair = min(ladder, key=lambda k: abs(ladder[k] - 0.5)) if ladder else None
         stats[NAMES[s]] = dict(proj=st['proj'], median=st['med'], p25=st['lo'], p75=st['hi'], seasonAvg=st['szn'], last5Avg=st['l5'],
                                fairLine=float(fair) if fair else None, pOver=ladder)
         if st['szn'] >= MIN_SZN[s]:
-            line = math.floor(st['szn']) + 0.5; po = p_over(mu, line, **dp)
+            line = math.floor(st['szn']) + 0.5; po = 0.5 + CAL * (p_over(mu, line, **dp) - 0.5)
             picks.append(dict(player=p['name'], team=p['team'], opponent=p['opp'], stat=NAMES[s], line=line, lineSource='season average (stand-in)',
                               pick='Over' if po >= 0.5 else 'Under', chance=round(max(po, 1 - po), 3), proj=st['proj']))
     players.append(dict(name=p['name'], team=p['team'], opponent=p['opp'], home=bool(p['home']), pos=p['pos'], projMin=p['projMin'],
