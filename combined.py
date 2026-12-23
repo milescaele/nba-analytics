@@ -1,7 +1,7 @@
 """Combined picks for the picks agent: nba/combined_picks.json (overwritten daily) and nba/combined/<date>.json.
 
 For every line in the agent's feed (https://green-beans-phi.vercel.app/nba/agent_picks.json) that this model projects:
-  modelChance  = this model's calibrated chance (50% + 0.7 x (raw - 50%))
+  modelChance  = this model's chance from the learning layer (engine/meta.json), or 50% + 0.7 x (raw - 50%) without it
   marketChance = Polymarket's current price for that exact player, stat and line, when Polymarket lists it
   ourChance    = model blended with the market price (weights fitted Nov 10 - Dec 21 2026), or the model alone
   chance       = average of ourChance and the agent's chance, for the side picked
@@ -48,7 +48,11 @@ from model import Data, p_over
 import project as PJ
 import polymarket as PM
 import injury as I
-P = PJ.project(Data(), S)
+D = Data(); P = PJ.project(D, S)
+# learning layer: coefficients refit daily in the artifact pipeline on every graded pick (copied here as engine/meta.json)
+import meta as MT
+META = json.load(open('engine/meta.json')) if os.path.exists('engine/meta.json') else None
+CTXS = MT.context(D.P, D.T, [(S, g['home'], g['away'], 1) for g in P['games']] + [(S, g['away'], g['home'], 0) for g in P['games']]) if META else {}
 proj = {I.key(p['name']): p for p in P['players']}
 print('players projected', len(proj))
 
@@ -103,7 +107,9 @@ for a in items:
     status = inj.get(k)
     if status in ('Out', 'Doubtful'): skipped['injured'] += 1; continue
     line = float(a['line']); mu = p['stats'][st]['proj']; dp = P['disp'][st]
-    pm = 0.5 + CAL * (p_over(mu, line, **dp) - 0.5)
+    raw = p_over(mu, line, **dp); sd = p['stats'][st]
+    if META: pm = MT.predict(META, MT.row_features(st, raw, mu, line, sd['szn'], sd['l5'], p['projMin'], CTXS.get((S, p['team'], k), {})))
+    else: pm = 0.5 + CAL * (raw - 0.5)
     tok = want.get((k, st, line)); mk, bid, ask = market_p(tok) if tok else (None, None, None)
     ours = pm if mk is None else 1 / (1 + math.exp(-(W['b0'] + W['coef'][0] * lg(clip(pm)) + W['coef'][1] * lg(clip(mk)))))
     ag = a['chance'] if str(a.get('pick', '')).lower() == 'over' else 1 - a['chance']      # agent's P(over)
