@@ -1,52 +1,52 @@
 {
  "date": "2026-12-24",
- "generatedAt": "2026-12-24T02:20:11Z",
+ "generatedAt": "2026-12-24T11:59:40Z",
  "games": [],
  "teams": {},
  "players": [],
  "meta": {
   "source": "cdn.nba.com box scores and play-by-play; official NBA schedule PDF",
-  "gamesThrough": "2026-12-22",
-  "gamesUsed": 438,
-  "leaguePace": 100.8,
+  "gamesThrough": "2026-12-23",
+  "gamesUsed": 453,
+  "leaguePace": 100.7,
   "leagueAllowsByPos": {
    "PG": {
-    "pts": 25.6,
+    "pts": 25.5,
     "reb": 5.6,
     "ast": 8.2,
     "fg3m": 3.3
    },
    "SG": {
-    "pts": 24.3,
-    "reb": 6.6,
-    "ast": 5.2,
+    "pts": 24.7,
+    "reb": 6.7,
+    "ast": 5.3,
     "fg3m": 3.6
    },
    "SF": {
-    "pts": 22.1,
-    "reb": 8.4,
-    "ast": 4.7,
-    "fg3m": 3.1
+    "pts": 21.2,
+    "reb": 8.0,
+    "ast": 4.5,
+    "fg3m": 3.0
    },
    "PF": {
-    "pts": 22.1,
-    "reb": 9.8,
-    "ast": 4.4,
+    "pts": 22.6,
+    "reb": 9.9,
+    "ast": 4.5,
     "fg3m": 2.4
    },
    "C": {
-    "pts": 18.4,
-    "reb": 13.1,
+    "pts": 18.6,
+    "reb": 13.2,
     "ast": 3.9,
     "fg3m": 1.0
    }
   },
   "blowoutDef": "|final margin| >= 15",
   "blowoutModel": {
-   "homeCourt": 1.35,
-   "marginSd": 13.75,
-   "seasonRate": 0.299,
-   "modelMeanRate": 0.299
+   "homeCourt": 1.11,
+   "marginSd": 14.02,
+   "seasonRate": 0.305,
+   "modelMeanRate": 0.306
   },
   "notes": [
    "date is the US Eastern game date (= SGT date when generated at 13:30 SGT)",
