@@ -1,0 +1,44 @@
+{
+ "date": "2026-12-24",
+ "generatedAt": "2026-12-24T02:20:05Z",
+ "trainedOn": [
+  "2026-12-03",
+  "2026-12-23"
+ ],
+ "games": [],
+ "players": [],
+ "assumedOut": [],
+ "bestPicks": [],
+ "meta": {
+  "model": "minutes x per-minute rate x opponent-by-position x pace; retuned daily on the last 21 days",
+  "pOver": "stats.<stat>.pOver maps a .5 line to the chance of going over it; for another line, use the nearest or the fair line",
+  "testedHitRate": [
+   {
+    "chance": "50-55%",
+    "hit": 0.511
+   },
+   {
+    "chance": "55-60%",
+    "hit": 0.576
+   },
+   {
+    "chance": "60-65%",
+    "hit": 0.636
+   },
+   {
+    "chance": "65-70%",
+    "hit": 0.685
+   },
+   {
+    "chance": "70%+",
+    "hit": 0.745
+   }
+  ],
+  "notes": [
+   "date is the US Eastern game date (same as nba/latest.json)",
+   "bestPicks use a stand-in line at the season average; compare with your real line before using",
+   "assumedOut = missed the team's last game injured; not the official injury report",
+   "same numbers as the NBA prop projections artifact"
+  ]
+ }
+}

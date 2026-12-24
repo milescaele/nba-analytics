@@ -1,0 +1,60 @@
+{
+ "date": "2026-12-24",
+ "generatedAt": "2026-12-24T02:20:11Z",
+ "games": [],
+ "teams": {},
+ "players": [],
+ "meta": {
+  "source": "cdn.nba.com box scores and play-by-play; official NBA schedule PDF",
+  "gamesThrough": "2026-12-22",
+  "gamesUsed": 438,
+  "leaguePace": 100.8,
+  "leagueAllowsByPos": {
+   "PG": {
+    "pts": 25.6,
+    "reb": 5.6,
+    "ast": 8.2,
+    "fg3m": 3.3
+   },
+   "SG": {
+    "pts": 24.3,
+    "reb": 6.6,
+    "ast": 5.2,
+    "fg3m": 3.6
+   },
+   "SF": {
+    "pts": 22.1,
+    "reb": 8.4,
+    "ast": 4.7,
+    "fg3m": 3.1
+   },
+   "PF": {
+    "pts": 22.1,
+    "reb": 9.8,
+    "ast": 4.4,
+    "fg3m": 2.4
+   },
+   "C": {
+    "pts": 18.4,
+    "reb": 13.1,
+    "ast": 3.9,
+    "fg3m": 1.0
+   }
+  },
+  "blowoutDef": "|final margin| >= 15",
+  "blowoutModel": {
+   "homeCourt": 1.35,
+   "marginSd": 13.75,
+   "seasonRate": 0.299,
+   "modelMeanRate": 0.299
+  },
+  "notes": [
+   "date is the US Eastern game date (= SGT date when generated at 13:30 SGT)",
+   "status 'out' = inactive with injury in team's most recent game; not the official injury report",
+   "positions: most frequent starting position; non-starters assigned by statistical profile",
+   "allowsByPos = per-game totals by opposing players at that position",
+   "usage = possession-ending share while on court (FGA + 0.44*FTA + TOV)",
+   "projMin = 0.6*L5 + 0.4*season (appearances), blended 50/50 with minutes in games without current key absentees when >= 2 such games"
+  ]
+ }
+}
