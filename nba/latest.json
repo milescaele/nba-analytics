@@ -1,6 +1,6 @@
 {
  "date": "2026-12-26",
- "generatedAt": "2026-12-26T02:07:28Z",
+ "generatedAt": "2026-12-26T11:20:21Z",
  "games": [
   {
    "home": "WAS",
@@ -8,7 +8,7 @@
    "tipUtc": "2026-12-26T18:00:00Z",
    "projPace": 101.1,
    "projPossessions": 102.0,
-   "projMarginHome": -3.2,
+   "projMarginHome": -3.3,
    "blowoutRisk": 0.3,
    "notes": [
     "WAS without Anthony Davis last game (Mid back Soreness)",
@@ -23,7 +23,7 @@
    "tipUtc": "2026-12-26T20:30:00Z",
    "projPace": 98.4,
    "projPossessions": 99.0,
-   "projMarginHome": 4.5,
+   "projMarginHome": 4.4,
    "blowoutRisk": 0.31,
    "notes": [
     "slow-paced matchup",
@@ -88,7 +88,7 @@
    "tipUtc": "2026-12-27T01:00:00Z",
    "projPace": 101.6,
    "projPossessions": 102.5,
-   "projMarginHome": -1.8,
+   "projMarginHome": -1.9,
    "blowoutRisk": 0.29,
    "notes": [
     "DET weak rim protection (opp 67.7% at rim)",
@@ -109,7 +109,7 @@
    "tipUtc": "2026-12-27T01:00:00Z",
    "projPace": 100.1,
    "projPossessions": 100.1,
-   "projMarginHome": 3.2,
+   "projMarginHome": 3.1,
    "blowoutRisk": 0.3,
    "notes": [
     "PHX weak on defensive glass (opp OREB 31.1%)",
@@ -9438,7 +9438,7 @@
  "meta": {
   "source": "cdn.nba.com box scores and play-by-play; official NBA schedule PDF",
   "gamesThrough": "2026-12-25",
-  "gamesUsed": 456,
+  "gamesUsed": 458,
   "leaguePace": 100.7,
   "leagueAllowsByPos": {
    "PG": {
@@ -9457,7 +9457,7 @@
     "pts": 21.2,
     "reb": 8.0,
     "ast": 4.5,
-    "fg3m": 3.0
+    "fg3m": 2.9
    },
    "PF": {
     "pts": 22.6,
@@ -9474,9 +9474,9 @@
   },
   "blowoutDef": "|final margin| >= 15",
   "blowoutModel": {
-   "homeCourt": 1.14,
-   "marginSd": 14.15,
-   "seasonRate": 0.307,
+   "homeCourt": 1.1,
+   "marginSd": 14.13,
+   "seasonRate": 0.306,
    "modelMeanRate": 0.31
   },
   "notes": [
