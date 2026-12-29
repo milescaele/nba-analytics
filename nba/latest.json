@@ -1,6 +1,6 @@
 {
  "date": "2026-12-29",
- "generatedAt": "2026-12-29T04:10:17Z",
+ "generatedAt": "2026-12-29T13:10:18Z",
  "games": [
   {
    "home": "ATL",
@@ -24,7 +24,7 @@
    "home": "CHA",
    "away": "ORL",
    "tipUtc": "2026-12-30T00:00:00Z",
-   "projPace": 94.1,
+   "projPace": 94.0,
    "projPossessions": 94.6,
    "projMarginHome": -1.0,
    "blowoutRisk": 0.29,
@@ -62,7 +62,7 @@
    "tipUtc": "2026-12-30T01:00:00Z",
    "projPace": 103.4,
    "projPossessions": 103.3,
-   "projMarginHome": 2.7,
+   "projMarginHome": 2.6,
    "blowoutRisk": 0.29,
    "notes": [
     "DAL concede corner 3s (11.5 corner 3PA/100)",
@@ -275,20 +275,20 @@
      "blk": 0.4
     },
     "SG": {
-     "pts": 19.1,
-     "reb": 6.5,
+     "pts": 19.4,
+     "reb": 6.6,
      "ast": 3.9,
-     "fg3m": 3.1,
+     "fg3m": 3.2,
      "stl": 1.5,
-     "blk": 0.3
+     "blk": 0.4
     },
     "SF": {
-     "pts": 22.0,
-     "reb": 8.8,
+     "pts": 21.8,
+     "reb": 8.7,
      "ast": 4.2,
-     "fg3m": 3.2,
-     "stl": 2.2,
-     "blk": 0.8
+     "fg3m": 3.1,
+     "stl": 2.1,
+     "blk": 0.7
     },
     "PF": {
      "pts": 22.4,
@@ -384,19 +384,19 @@
      "blk": 0.5
     },
     "SG": {
-     "pts": 23.4,
+     "pts": 24.6,
      "reb": 5.8,
-     "ast": 5.1,
-     "fg3m": 3.7,
-     "stl": 1.9,
+     "ast": 5.2,
+     "fg3m": 3.8,
+     "stl": 2.1,
      "blk": 0.5
     },
     "SF": {
-     "pts": 23.1,
+     "pts": 21.9,
      "reb": 8.6,
-     "ast": 4.9,
-     "fg3m": 3.4,
-     "stl": 1.9,
+     "ast": 4.8,
+     "fg3m": 3.3,
+     "stl": 1.7,
      "blk": 0.9
     },
     "PF": {
@@ -438,18 +438,18 @@
      "blk": 0.4
     },
     "SG": {
-     "pts": 24.4,
-     "reb": 5.5,
+     "pts": 24.6,
+     "reb": 5.6,
      "ast": 4.7,
-     "fg3m": 3.4,
+     "fg3m": 3.5,
      "stl": 1.7,
      "blk": 0.5
     },
     "SF": {
-     "pts": 20.5,
-     "reb": 7.8,
+     "pts": 20.2,
+     "reb": 7.6,
      "ast": 4.0,
-     "fg3m": 2.9,
+     "fg3m": 2.8,
      "stl": 2.1,
      "blk": 0.7
     },
@@ -489,16 +489,16 @@
      "blk": 0.5
     },
     "SG": {
-     "pts": 24.7,
-     "reb": 7.5,
+     "pts": 24.9,
+     "reb": 7.6,
      "ast": 5.0,
      "fg3m": 3.5,
-     "stl": 2.0,
+     "stl": 2.1,
      "blk": 0.8
     },
     "SF": {
-     "pts": 19.9,
-     "reb": 8.0,
+     "pts": 19.7,
+     "reb": 7.9,
      "ast": 3.8,
      "fg3m": 2.6,
      "stl": 1.6,
@@ -540,17 +540,17 @@
      "blk": 0.6
     },
     "SG": {
-     "pts": 26.8,
-     "reb": 7.6,
-     "ast": 5.6,
+     "pts": 27.0,
+     "reb": 7.7,
+     "ast": 5.8,
      "fg3m": 4.2,
      "stl": 2.0,
      "blk": 0.5
     },
     "SF": {
-     "pts": 22.6,
-     "reb": 8.2,
-     "ast": 5.0,
+     "pts": 22.5,
+     "reb": 8.1,
+     "ast": 4.9,
      "fg3m": 3.0,
      "stl": 1.7,
      "blk": 0.8
@@ -595,18 +595,18 @@
      "blk": 0.4
     },
     "SG": {
-     "pts": 23.4,
-     "reb": 6.5,
-     "ast": 6.0,
-     "fg3m": 3.3,
+     "pts": 23.8,
+     "reb": 6.7,
+     "ast": 6.1,
+     "fg3m": 3.4,
      "stl": 2.1,
      "blk": 0.6
     },
     "SF": {
-     "pts": 20.9,
-     "reb": 8.3,
-     "ast": 4.5,
-     "fg3m": 3.1,
+     "pts": 20.5,
+     "reb": 8.1,
+     "ast": 4.4,
+     "fg3m": 3.0,
      "stl": 2.1,
      "blk": 0.8
     },
@@ -648,19 +648,19 @@
      "blk": 0.8
     },
     "SG": {
-     "pts": 23.9,
-     "reb": 6.3,
-     "ast": 5.4,
-     "fg3m": 2.9,
-     "stl": 2.0,
+     "pts": 24.5,
+     "reb": 6.5,
+     "ast": 5.5,
+     "fg3m": 3.0,
+     "stl": 2.1,
      "blk": 0.6
     },
     "SF": {
-     "pts": 20.3,
-     "reb": 6.8,
-     "ast": 4.1,
-     "fg3m": 2.9,
-     "stl": 1.2,
+     "pts": 19.8,
+     "reb": 6.6,
+     "ast": 4.0,
+     "fg3m": 2.8,
+     "stl": 1.1,
      "blk": 0.8
     },
     "PF": {
@@ -701,20 +701,20 @@
      "blk": 0.4
     },
     "SG": {
-     "pts": 28.0,
+     "pts": 28.3,
      "reb": 6.5,
-     "ast": 5.3,
-     "fg3m": 4.2,
+     "ast": 5.4,
+     "fg3m": 4.3,
      "stl": 1.5,
      "blk": 0.6
     },
     "SF": {
-     "pts": 20.2,
+     "pts": 19.9,
      "reb": 7.5,
-     "ast": 5.0,
-     "fg3m": 3.0,
+     "ast": 4.9,
+     "fg3m": 2.9,
      "stl": 1.5,
-     "blk": 0.9
+     "blk": 0.8
     },
     "PF": {
      "pts": 21.9,
@@ -756,15 +756,15 @@
     },
     "SG": {
      "pts": 21.8,
-     "reb": 6.2,
+     "reb": 6.4,
      "ast": 4.5,
      "fg3m": 3.2,
      "stl": 1.7,
      "blk": 0.7
     },
     "SF": {
-     "pts": 23.8,
-     "reb": 7.9,
+     "pts": 23.7,
+     "reb": 7.7,
      "ast": 4.8,
      "fg3m": 3.7,
      "stl": 1.7,
@@ -802,19 +802,19 @@
    "gp": 32,
    "allowsByPos": {
     "PG": {
-     "pts": 21.2,
+     "pts": 20.8,
      "reb": 5.5,
-     "ast": 7.5,
-     "fg3m": 3.3,
+     "ast": 7.4,
+     "fg3m": 3.2,
      "stl": 1.3,
      "blk": 0.3
     },
     "SG": {
-     "pts": 25.7,
+     "pts": 26.1,
      "reb": 6.6,
-     "ast": 5.9,
-     "fg3m": 3.9,
-     "stl": 1.8,
+     "ast": 6.0,
+     "fg3m": 4.0,
+     "stl": 1.9,
      "blk": 0.7
     },
     "SF": {
@@ -863,17 +863,17 @@
      "blk": 0.3
     },
     "SG": {
-     "pts": 23.4,
+     "pts": 23.7,
      "reb": 6.4,
-     "ast": 5.4,
+     "ast": 5.5,
      "fg3m": 3.4,
-     "stl": 2.0,
+     "stl": 2.1,
      "blk": 0.7
     },
     "SF": {
-     "pts": 18.9,
-     "reb": 6.4,
-     "ast": 4.9,
+     "pts": 18.7,
+     "reb": 6.3,
+     "ast": 4.8,
      "fg3m": 2.9,
      "stl": 1.7,
      "blk": 1.3
@@ -970,17 +970,17 @@
      "blk": 0.4
     },
     "SG": {
-     "pts": 24.4,
-     "reb": 6.5,
+     "pts": 24.5,
+     "reb": 6.6,
      "ast": 5.7,
      "fg3m": 3.3,
      "stl": 2.2,
      "blk": 0.7
     },
     "SF": {
-     "pts": 18.9,
+     "pts": 18.8,
      "reb": 7.5,
-     "ast": 3.7,
+     "ast": 3.6,
      "fg3m": 2.2,
      "stl": 2.1,
      "blk": 0.6
@@ -1021,16 +1021,16 @@
      "blk": 0.4
     },
     "SG": {
-     "pts": 25.9,
+     "pts": 26.0,
      "reb": 7.3,
      "ast": 6.2,
-     "fg3m": 3.7,
+     "fg3m": 3.8,
      "stl": 1.9,
      "blk": 0.8
     },
     "SF": {
-     "pts": 25.6,
-     "reb": 8.8,
+     "pts": 25.5,
+     "reb": 8.7,
      "ast": 4.7,
      "fg3m": 3.5,
      "stl": 2.0,
@@ -1076,19 +1076,19 @@
      "blk": 0.3
     },
     "SG": {
-     "pts": 22.7,
-     "reb": 7.7,
+     "pts": 23.3,
+     "reb": 7.9,
      "ast": 5.5,
-     "fg3m": 3.4,
-     "stl": 1.5,
+     "fg3m": 3.5,
+     "stl": 1.6,
      "blk": 0.6
     },
     "SF": {
-     "pts": 18.1,
-     "reb": 7.6,
+     "pts": 17.5,
+     "reb": 7.4,
      "ast": 4.0,
-     "fg3m": 2.6,
-     "stl": 1.3,
+     "fg3m": 2.5,
+     "stl": 1.2,
      "blk": 0.6
     },
     "PF": {
@@ -4720,7 +4720,7 @@
   {
    "name": "Ben Sheppard",
    "team": "IND",
-   "pos": "SF",
+   "pos": "SG",
    "projMin": 0.0,
    "minL5": 12.2,
    "minSzn": 12.2,
@@ -10671,7 +10671,7 @@
  "meta": {
   "source": "cdn.nba.com box scores and play-by-play; official NBA schedule PDF",
   "gamesThrough": "2026-12-28",
-  "gamesUsed": 480,
+  "gamesUsed": 482,
   "leaguePace": 100.7,
   "leagueAllowsByPos": {
    "PG": {
@@ -10681,13 +10681,13 @@
     "fg3m": 3.3
    },
    "SG": {
-    "pts": 23.7,
+    "pts": 23.9,
     "reb": 6.5,
-    "ast": 5.0,
+    "ast": 5.1,
     "fg3m": 3.5
    },
    "SF": {
-    "pts": 21.5,
+    "pts": 21.3,
     "reb": 8.0,
     "ast": 4.5,
     "fg3m": 3.0
@@ -10707,10 +10707,10 @@
   },
   "blowoutDef": "|final margin| >= 15",
   "blowoutModel": {
-   "homeCourt": 1.29,
-   "marginSd": 14.06,
-   "seasonRate": 0.304,
-   "modelMeanRate": 0.308
+   "homeCourt": 1.27,
+   "marginSd": 14.04,
+   "seasonRate": 0.303,
+   "modelMeanRate": 0.307
   },
   "notes": [
    "date is the US Eastern game date (= SGT date when generated at 13:30 SGT)",
